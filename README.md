@@ -107,11 +107,11 @@ The split was 80/20 for train/test, with real and fake balanced 50/50.
 
 **Team members:**
 
-- Eman Mostafa Elsayed (team leader)
+- **Samar Khalid Zidan**
+- Eman Mostafa Elsayed
 - Zeinab Mohy Tohamy
 - Abdel Rahman Mostafa
 - Fawzi Mohamed Fawzi
-- **Samar Khalid Zidan**
 - Munir Mohamed Atef
 
 **Supervisors:**
